@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Holi Colors</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+text-align:center;
+overflow:hidden;
+background:#fff7fb;
+}
+
+/* Heading */
+
+h1{
+margin-top:40px;
+font-size:40px;
+position:relative;
+z-index:2;
+}
+
+/* Color boxes */
+
+.colors{
+margin-top:60px;
+position:relative;
+z-index:2;
+}
+
+.colorBox{
+display:inline-block;
+margin:20px;
+cursor:pointer;
+}
+
+.square{
+width:90px;
+height:90px;
+border-radius:10px;
+}
+
+.colorName{
+margin-top:8px;
+font-weight:bold;
+}
+
+/* spreading color animation */
+
+.spread{
+position:fixed;
+top:50%;
+left:50%;
+width:40px;
+height:40px;
+border-radius:50%;
+transform:translate(-50%,-50%);
+animation:spreadColor 1s forwards;
+z-index:5;
+}
+
+@keyframes spreadColor{
+0%{
+width:40px;
+height:40px;
+}
+100%{
+width:220vw;
+height:220vw;
+}
+}
+
+/* emoji animation */
+
+.emoji{
+position:absolute;
+font-size:35px;
+opacity:0.7;
+animation:float linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(-10vh);
+}
+100%{
+transform:translateY(110vh);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🎨 Choose a Holi Color</h1>
+
+<div class="colors">
+
+<div class="colorBox" onclick="spread('red')">
+<div class="square" style="background:red"></div>
+<div class="colorName">Red</div>
+</div>
+
+<div class="colorBox" onclick="spread('yellow')">
+<div class="square" style="background:yellow"></div>
+<div class="colorName">Yellow</div>
+</div>
+
+<div class="colorBox" onclick="spread('purple')">
+<div class="square" style="background:purple"></div>
+<div class="colorName">Purple</div>
+</div>
+
+<div class="colorBox" onclick="spread('pink')">
+<div class="square" style="background:pink"></div>
+<div class="colorName">Pink</div>
+</div>
+
+<div class="colorBox" onclick="spread('skyblue')">
+<div class="square" style="background:skyblue"></div>
+<div class="colorName">Sky Blue</div>
+</div>
+
+</div>
+
+<!-- MANY FLOATING EMOJIS -->
+
+<div class="emoji" style="left:5%;animation-duration:6s;">🫟</div>
+<div class="emoji" style="left:10%;animation-duration:8s;">🫧</div>
+<div class="emoji" style="left:15%;animation-duration:7s;">🫟</div>
+<div class="emoji" style="left:20%;animation-duration:9s;">🫧</div>
+<div class="emoji" style="left:30%;animation-duration:6s;">🫟</div>
+<div class="emoji" style="left:40%;animation-duration:10s;">🫧</div>
+<div class="emoji" style="left:50%;animation-duration:7s;">🫟</div>
+<div class="emoji" style="left:60%;animation-duration:8s;">🫧</div>
+<div class="emoji" style="left:70%;animation-duration:9s;">🫟</div>
+<div class="emoji" style="left:80%;animation-duration:7s;">🫧</div>
+<div class="emoji" style="left:90%;animation-duration:6s;">🫟</div>
+
+<script>
+
+function spread(color){
+
+let splash=document.createElement("div");
+
+splash.className="spread";
+splash.style.background=color;
+
+document.body.appendChild(splash);
+
+setTimeout(()=>{
+splash.remove();
+},1000);
+
+}
+
+</script>
+
+</body>
+</html>
