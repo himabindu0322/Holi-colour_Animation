@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Holi</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+text-align:center;
+overflow:hidden;
+background:linear-gradient(45deg,red,orange,yellow,purple,pink,skyblue);
+background-size:400% 400%;
+animation:bgmove 8s infinite alternate;
+}
+
+@keyframes bgmove{
+0%{background-position:left;}
+100%{background-position:right;}
+}
+
+.container{
+padding-top:150px;
+color:white;
+position:relative;
+z-index:2;
+}
+
+h1{
+font-size:50px;
+text-shadow:2px 2px 6px black;
+}
+
+.quote{
+font-size:22px;
+margin-top:20px;
+}
+
+button{
+margin-top:40px;
+padding:15px 30px;
+font-size:20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+background:white;
+}
+
+/* floating color bubbles */
+
+.bubble{
+position:absolute;
+border-radius:50%;
+opacity:0.6;
+animation:float 12s infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh) scale(0.5);
+}
+100%{
+transform:translateY(-10vh) scale(1);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌸🎨 Happy Holi 🔫</h1>
+
+<p class="quote">
+"Let the colors of Holi spread happiness, joy and positivity in your life!"
+</p>
+
+<a href="colors.html">
+<button>Click Here</button>
+</a>
+
+</div>
+
+<!-- floating colors -->
+
+<div class="bubble" style="width:60px;height:60px;background:red;left:10%;animation-duration:9s;"></div>
+
+<div class="bubble" style="width:50px;height:50px;background:yellow;left:25%;animation-duration:12s;"></div>
+
+<div class="bubble" style="width:70px;height:70px;background:pink;left:40%;animation-duration:10s;"></div>
+
+<div class="bubble" style="width:60px;height:60px;background:purple;left:60%;animation-duration:11s;"></div>
+
+<div class="bubble" style="width:50px;height:50px;background:skyblue;left:80%;animation-duration:13s;"></div>
+
+</body>
+</html>
